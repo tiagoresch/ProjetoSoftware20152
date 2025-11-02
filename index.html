@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solarium Energia - Energia Solar Inteligente</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="container top-bar__content">
+      <div class="logo">Solarium<span>Energia</span></div>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>Energia solar completa para empresas e residências</h1>
+          <p>
+            Projetamos, instalamos e monitoramos sistemas fotovoltaicos eficientes
+            que reduzem sua conta de energia em até 95% e valorizam o imóvel.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#simulador">Simule sua economia</a>
+            <a class="btn btn--outline" href="#contato">Fale com especialistas</a>
+          </div>
+        </div>
+        <div class="hero__card">
+          <h2>Por que escolher a Solarium?</h2>
+          <ul>
+            <li>Equipe de engenheiros credenciados pelo CREA</li>
+            <li>Garantia total de 5 anos na instalação</li>
+            <li>Monitoramento remoto 24/7</li>
+            <li>Atendimento em todo o Brasil</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container section__grid">
+        <div>
+          <h2>Especialistas em energia limpa</h2>
+          <p>
+            A Solarium Energia nasceu com o propósito de democratizar o acesso à
+            energia solar no Brasil. Nosso time multidisciplinar acompanha cada
+            etapa do projeto, desde o estudo de viabilidade até a homologação junto
+            à concessionária.
+          </p>
+          <p>
+            Com mais de 500 sistemas instalados, somamos 12 MWp conectados à rede e
+            toneladas de CO₂ evitadas na atmosfera.
+          </p>
+        </div>
+        <div class="card card--accent">
+          <h3>Nossos diferenciais</h3>
+          <ul>
+            <li>Projetos personalizados com softwares de simulação</li>
+            <li>Parcerias com os principais fabricantes do mercado</li>
+            <li>Financiamentos facilitados em até 72x</li>
+            <li>Equipe própria de instalação e manutenção</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="beneficios">
+      <div class="container">
+        <h2>Benefícios da energia solar</h2>
+        <div class="benefits">
+          <article class="benefit">
+            <h3>Economia imediata</h3>
+            <p>Reduza drasticamente a conta de energia logo após a ativação do sistema.</p>
+          </article>
+          <article class="benefit">
+            <h3>Sustentabilidade</h3>
+            <p>Energia limpa e inesgotável que contribui para um planeta mais verde.</p>
+          </article>
+          <article class="benefit">
+            <h3>Valorização do imóvel</h3>
+            <p>Instalações solares aumentam o valor de revenda e a atratividade do empreendimento.</p>
+          </article>
+          <article class="benefit">
+            <h3>Baixa manutenção</h3>
+            <p>Componentes com alta durabilidade e assistência técnica especializada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="solucoes">
+      <div class="container">
+        <h2>Soluções completas</h2>
+        <div class="solutions">
+          <article class="solution-card">
+            <h3>Residencial</h3>
+            <p>Sistemas otimizados para casas e condomínios com rápida instalação.</p>
+          </article>
+          <article class="solution-card">
+            <h3>Comercial</h3>
+            <p>Projetos para lojas, galpões e escritórios com payback acelerado.</p>
+          </article>
+          <article class="solution-card">
+            <h3>Industrial</h3>
+            <p>Grandes usinas solares com monitoramento em tempo real e suporte dedicado.</p>
+          </article>
+          <article class="solution-card">
+            <h3>Agronegócio</h3>
+            <p>Sistemas robustos para pivôs, irrigação e armazenamento com energia segura.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="simulador">
+      <div class="container simulator">
+        <div class="simulator__copy">
+          <h2>Simule a sua economia</h2>
+          <p>Informe o valor médio da sua conta de luz para estimarmos a redução com energia solar.</p>
+          <form id="calculator" class="calculator" aria-label="Simulador de economia">
+            <label for="bill">Conta de energia atual (R$)</label>
+            <input type="number" id="bill" name="bill" min="0" step="0.01" required />
+            <label for="offset">Percentual de compensação</label>
+            <input type="range" id="offset" name="offset" min="50" max="100" value="90" />
+            <output id="offsetValue" for="offset">90%</output>
+            <button type="submit" class="btn btn--primary">Calcular economia</button>
+          </form>
+        </div>
+        <div class="simulator__result" aria-live="polite">
+          <h3>Resultado estimado</h3>
+          <p id="savings">Preencha os dados para visualizar sua economia.</p>
+          <p class="note">*Estimativa baseada em cenários médios de compensação energética.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="container">
+        <h2>Projetos em destaque</h2>
+        <div class="projects">
+          <figure class="project-card">
+            <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=800&q=80" alt="Painéis solares em telhado residencial" />
+            <figcaption>Residencial Vista Alegre - 15 kWp - Porto Alegre/RS</figcaption>
+          </figure>
+          <figure class="project-card">
+            <img src="https://images.unsplash.com/photo-1584270354949-1f9a7f5e6f4b?auto=format&fit=crop&w=800&q=80" alt="Fazenda com placas solares" />
+            <figcaption>Sítio Nova Era - 32 kWp - Chapecó/SC</figcaption>
+          </figure>
+          <figure class="project-card">
+            <img src="https://images.unsplash.com/photo-1584270354949-1f9a7f5e6f4b?auto=format&fit=crop&w=800&q=80" alt="Usina solar comercial" />
+            <figcaption>Centro Logístico Alfa - 110 kWp - Curitiba/PR</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="depoimentos">
+      <div class="container testimonials">
+        <div>
+          <h2>Clientes satisfeitos</h2>
+          <p>Histórias reais de quem já economiza com a Solarium Energia.</p>
+        </div>
+        <div class="testimonial-list">
+          <blockquote class="testimonial">
+            "Em menos de um ano recuperamos o investimento. Atendimento impecável!"
+            <cite>— Ana Souza, empresária</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            "A equipe cuidou de toda a burocracia e a geração ficou acima da expectativa."
+            <cite>— Carlos Pereira, agricultor</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            "O aplicativo de monitoramento é intuitivo e nos dá segurança total."
+            <cite>— Fernanda Lima, síndica</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container faq">
+        <h2>Dúvidas frequentes</h2>
+        <details>
+          <summary>O que está incluso no projeto de energia solar?</summary>
+          <p>Realizamos análise de consumo, projeto elétrico, instalação, homologação e monitoramento.</p>
+        </details>
+        <details>
+          <summary>Qual o prazo médio para instalação?</summary>
+          <p>Entre 30 e 60 dias após a assinatura, variando conforme o porte do sistema e a concessionária.</p>
+        </details>
+        <details>
+          <summary>É possível financiar?</summary>
+          <p>Sim! Trabalhamos com bancos parceiros que oferecem linhas específicas para energia solar.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section--highlight" id="contato">
+      <div class="container contact">
+        <div class="contact__info">
+          <h2>Pronto para gerar sua própria energia?</h2>
+          <p>Envie seus dados e receba um projeto personalizado em até 48h.</p>
+          <ul>
+            <li><strong>Telefone:</strong> (55) 99999-0000</li>
+            <li><strong>Email:</strong> contato@solariumenergia.com.br</li>
+            <li><strong>Endereço:</strong> Av. Solar, 123 - Santa Maria/RS</li>
+          </ul>
+        </div>
+        <form class="contact__form" aria-label="Formulário de contato">
+          <label for="name">Nome</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="phone">Telefone</label>
+          <input type="tel" id="phone" name="phone" />
+
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit" class="btn btn--primary">Solicitar orçamento</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div>
+        <div class="logo">Solarium<span>Energia</span></div>
+        <p>© 2024 Solarium Energia. Todos os direitos reservados.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#politica">Política de privacidade</a>
+        <a href="#termos">Termos de uso</a>
+      </div>
+      <div class="footer__social">
+        <a href="https://www.instagram.com" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com" aria-label="Facebook">Facebook</a>
+        <a href="https://www.linkedin.com" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
